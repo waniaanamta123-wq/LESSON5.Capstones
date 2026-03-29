@@ -1,0 +1,40 @@
+body{
+    margin:0;
+    font-family:Georgia, Times, serif;
+}
+.topnav{
+    overflow:hidden;
+    background-color:darkkhaki;
+}
+.topnav a{
+    float:left;
+    color:bisque;
+    text-align: center;
+    padding: 14px 16px;
+    text-decoration:wavy;
+    font-size: medium;
+    font-style: italic;
+}
+.topnav a:hover{
+    background-color: burlywood;
+    color:chocolate;
+}
+.topnav a.active{
+    background-color: crimson;
+    font-weight: bold;
+    font-style: oblique;
+    color:beige;
+}
+.mySlides{
+    padding:100px 200px;
+}
+.card{
+    padding: 100px 200px;
+    font:message-box;
+    font-weight: lighter;
+    color: cornflowerblue;
+    width:100px;
+    height:200px;
+    border: 10px;
+    border-color: black;
+}
